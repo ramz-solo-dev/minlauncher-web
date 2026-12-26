@@ -1,0 +1,25 @@
+SITUS LAUNCHER MINIMAL
+======================
+
+Isi paket:
+  index.html            halaman utama (semua gaya dan skrip ada di dalamnya)
+  privasi/index.html    kebijakan privasi
+  img/                  ikon dan tangkapan layar
+  favicon.png, apple-touch-icon.png, og-image.png
+  robots.txt, _headers
+
+LANGKAH PASANG
+1. Taruh file APK di folder ini dengan nama MinLauncher.apk
+   (sejajar dengan index.html). APK dari GitHub Actions sudah bernama
+   MinLauncher.apk di dalam zip artifact-nya. Untuk rilis baru, timpa file itu.
+2. Buka index.html dengan editor teks, cari tulisan "EDIT:" lalu ganti:
+   - versi dan tanggal rilis (dua baris <meta name="app-...">)
+   - SHA-256 APK (opsional, tertera di ringkasan run GitHub Actions)
+   - GANTI-DOMAIN.web.id menjadi domainmu
+   - tautan Telegram, WhatsApp, TikTok, email di bagian Kontak
+3. Unggah seluruh isi folder ke hosting statis:
+   Cloudflare Pages, Netlify (Drop), Vercel, atau hosting biasa.
+4. Hubungkan domain di pengaturan hosting.
+
+Uji lokal: buka index.html langsung di browser. Tombol unduh baru
+berfungsi penuh setelah situs online.
