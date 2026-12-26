@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Kebijakan Privasi · Launcher Minimal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Launcher Minimal tidak mengumpulkan data pribadi. Semua pengaturan tersimpan di perangkatmu.">
+<meta name="theme-color" content="#0B1F1F">
+<link rel="icon" type="image/png" href="../favicon.png">
+<style>
+:root{--bg1:#0B1F1F;--bg2:#133634;--ink:#E3F3F0;--soft:#9CC5BF;--tile:#1C3D3B;--glyph:#A5DDD5;color-scheme:dark}
+@media(prefers-color-scheme:light){:root{--bg1:#DCEBE8;--bg2:#B9D6D0;--ink:#0D2F2D;--soft:#42706B;--tile:#F3FAF8;--glyph:#14524F;color-scheme:light}}
+*{box-sizing:border-box}
+body{margin:0;font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.7;background:linear-gradient(180deg,var(--bg1),var(--bg2)) fixed;min-height:100vh}
+.wrap{width:min(760px,100% - 40px);margin:0 auto;padding:36px 0 72px}
+a{color:var(--glyph)}
+.back{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;margin-bottom:28px}
+h1{font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;font-weight:900;letter-spacing:-.02em;margin:0 0 6px}
+.upd{color:var(--soft);margin:0 0 30px}
+h2{font-size:1.25rem;margin:34px 0 8px;font-weight:700}
+p,li{color:var(--ink)}
+ul{padding-left:20px}
+.box{background:var(--tile);border-radius:20px;padding:18px 22px;margin:20px 0}
+.box b{color:var(--glyph)}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em;background:color-mix(in srgb,var(--glyph) 16%,transparent);padding:2px 8px;border-radius:999px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../">← Kembali</a>
+  <h1>Kebijakan Privasi</h1>
+  <p class="upd">Launcher Minimal · terakhir diperbarui 20 Desember 2026</p>
+
+  <div class="box"><b>Ringkasnya:</b> Launcher Minimal tidak mengumpulkan data pribadi apa pun. Tidak ada akun, iklan, analitik, atau pelacak, dan aplikasinya tidak meminta izin internet.</div>
+
+  <h2>Data yang tersimpan</h2>
+  <p>Aplikasi menyimpan pengaturanmu di penyimpanan internal aplikasi pada perangkatmu sendiri, dan tidak pernah dikirim ke mana pun. Isinya:</p>
+  <ul>
+    <li>pilihan tema, gaya ikon, gaya dan posisi jam;</li>
+    <li>aplikasi yang kamu pin ke beranda dan dock, serta urutannya;</li>
+    <li>aplikasi yang kamu sembunyikan;</li>
+    <li>pengaturan laci dan gestur;</li>
+    <li>jumlah berapa kali kamu membuka tiap aplikasi lewat launcher ini, dipakai hanya untuk urutan "Sering".</li>
+  </ul>
+  <p>Semua itu hilang saat kamu memilih Hapus data atau mencopot aplikasi.</p>
+
+  <h2>Daftar aplikasi terpasang</h2>
+  <p>Launcher perlu membaca daftar aplikasi yang bisa dibuka agar bisa menampilkannya di beranda dan laci. Daftar itu hanya dipakai di perangkatmu dan tidak dikirim ke mana pun.</p>
+
+  <h2>Izin yang diminta</h2>
+  <ul>
+    <li><code>REQUEST_DELETE_PACKAGES</code>: hanya dipakai saat kamu memilih Copot pemasangan pada sebuah aplikasi.</li>
+    <li><code>EXPAND_STATUS_BAR</code>: dipakai untuk membuka panel notifikasi saat kamu menarik layar ke bawah atau memakai gestur yang kamu atur.</li>
+  </ul>
+  <p>Aplikasi tidak meminta izin internet, kontak, lokasi, kamera, mikrofon, atau penyimpanan.</p>
+
+  <h2>Cadangan pengaturan</h2>
+  <p>File cadangan hanya dibuat saat kamu memintanya. File itu disimpan di lokasi yang kamu pilih sendiri lewat pemilih file sistem, dan berisi pengaturan di atas, termasuk nama paket aplikasi yang kamu pin atau sembunyikan. Siapa pun yang memegang file itu bisa membacanya, jadi simpan di tempat yang kamu percaya.</p>
+
+  <h2>Pencarian web dan senter</h2>
+  <p>Saat kamu memilih Cari di web, aplikasi hanya membuka browser atau aplikasi pencarian milikmu dengan kata yang kamu ketik. Setelah itu, kebijakan privasi layanan tersebut yang berlaku. Gestur Senter menyalakan lampu kilat tanpa memakai kamera.</p>
+
+  <h2>Perubahan kebijakan</h2>
+  <p>Kalau kebijakan ini berubah, tanggal pembaruan di atas ikut berubah. Pertanyaan bisa disampaikan lewat saluran kontak di <a href="../#kontak">halaman utama</a>.</p>
+</div>
+</body>
+</html>
