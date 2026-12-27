@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://ramz-solo-dev.github.io/minlauncher-web/sitemap.xml
